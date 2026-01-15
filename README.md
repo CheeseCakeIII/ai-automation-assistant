@@ -38,9 +38,8 @@ Content-Type: application/json
 {
   "text": "Requests arrive via email. A manager replies manually, copies name and phone into a table, and sometimes forgets to respond."
 }
+
 Response
-json
-Копировать код
 {
   "analysis": {
     "task_type": "business_process",
